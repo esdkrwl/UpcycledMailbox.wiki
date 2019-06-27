@@ -1,0 +1,1 @@
+Damit der Briefkasten in der Lage ist mit anderen Maschinen aus dem Internet zu kommunizieren, wurde dieser mit folgenden technischen ausgestattet
