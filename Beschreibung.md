@@ -15,4 +15,5 @@ Die UART-Schnittstelle erfüllt zwei Rollen. Zum einen ermöglicht sie es Status
 Als künftige Ergänzung ist die Anbindung eines ePaper Displays geplant. Dafür wurde bereits eine entsprechende Schnittstelle, welche pinkompatibel zu den e-Paper Modulen von [Waveshare](https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT) ist.
 
 Die folgende Abbildung zeigt die zuvor erwähnten Komponenten im Briefkasten:
+![](https://github.com/esdkrwl/UpcycledMailbox/blob/master/Abbildungen/Platine.png)
 
