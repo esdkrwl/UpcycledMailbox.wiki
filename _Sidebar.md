@@ -26,6 +26,8 @@
 # Benutzerhandbuch	
  [Inbetriebnahme](Inbetriebnahme)
 
+ [Hinweis](Hinweis)
+
  [WiFi Netzwerk ändern](WiFi-Netzwerk-ändern)
 
  [MQTT Einstellungen](MQTT-Einstellungen)
