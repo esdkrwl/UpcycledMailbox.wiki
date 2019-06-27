@@ -36,6 +36,4 @@
 
  [Tweets versenden](Tweets-versenden)
 
- [eMails versenden](eMails-versenden)
-
  [Known Issues](Known-Issues)
