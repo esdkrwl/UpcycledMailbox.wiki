@@ -1,4 +1,4 @@
-Zunächst muss das Paket [node-red-contrib-chatbot](https://flows.nodered.org/node/node-red-contrib-chatbot) installiert werden. Danach kann das Beispiel aus Abschnitt .. importiert werden.
+Zunächst muss das Paket [node-red-contrib-chatbot](https://flows.nodered.org/node/node-red-contrib-chatbot) installiert werden. Danach kann das Beispiel aus Abschnitt [Node-RED Flow](https://github.com/esdkrwl/UpcycledMailbox/wiki/Node-Red-Flow) importiert werden.
 
 Durch ein Doppelklick auf **Telegram Sender** und einem einfachen Klick auf den Stift neben dem Textfeld mit dem Inhalt "Briefkasten", öffnet sich das folgende Konfigurationsmenü:
 
