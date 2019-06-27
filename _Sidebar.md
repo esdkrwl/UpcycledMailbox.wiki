@@ -4,7 +4,8 @@
 
  [Systemübersicht](Systemübersicht)	
 
-# Hardware	
+# Hardware
+ [Beschreibung](Beschreibung)	
  [Schaltplan](Schaltplan)	
 
  [Bauteile und Preise](Bauteile-und-Preise)	
