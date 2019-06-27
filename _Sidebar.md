@@ -26,7 +26,7 @@
 # Benutzerhandbuch	
  [Inbetriebnahme](Inbetriebnahme)
 
- [Hinweis](Hinweis)
+ [Voraussetzungen](Voraussetzungen)
 
  [Firmware flashen](Firmware-flashen)
 
