@@ -28,6 +28,8 @@
 
  [Hinweis](Hinweis)
 
+ [Firmware flashen](Firmware-flashen)
+
  [WiFi Netzwerk ändern](WiFi-Netzwerk-ändern)
 
  [MQTT Einstellungen](MQTT-Einstellungen)
