@@ -3,7 +3,7 @@
 
 Die Hardware auf der Platine sind in funktionale Baugruppen eingestellt. 
 
-Die Baugruppe **Voltage Regulator** enthält einen JST-Connector und den Low-Dropout Voltage Regulator [MCP1700](http://ww1.microchip.com/downloads/en/DeviceDoc/20001826D.pdf), welcher die Spannung die Spannung des angeschlossenen LiPo Akkus auf 3.3V herunterregelt.
+Die Baugruppe **Voltage Regulator** enthält einen JST-Connector und den Low-Dropout Voltage Regulator [MCP1700](http://ww1.microchip.com/downloads/en/DeviceDoc/20001826D.pdf), welcher die Spannung eines (beispielsweise )LiPo Akkus auf 3.3V herunterregelt.
 
 Die Baugruppe **ePaper Connector** dient als künftige Schnittstelle für [ePaper](https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT) Displays aus dem Hause Waveshare. Es ist zu beachten, dass neben dem Display noch ein [Interface-Board](https://eckstein-shop.de/Waveshare-Universal-E-Ink-E-Paper-Raw-Panel-Driver-HAT-SPI-Raw-Panels) benötigt wird. Zusätzlich wurde der Stützkondensator C4 platziert. 
 
