@@ -1,0 +1,1 @@
+![](https://github.com/esdkrwl/UpcycledMailbox/blob/master/Abbildungen/Flussdiagram.svg)
