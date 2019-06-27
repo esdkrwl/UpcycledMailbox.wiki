@@ -23,9 +23,17 @@
 	
 # Benutzerhandbuch	
  [Inbetriebnahme](Inbetriebnahme)
- [Anpassung der Firmware](Anpassung-der-Firmware)
- []
 
-# Benutzerhandbuch
- [Known Issues]
- [Ausblick]
+ [WiFi Netzwerk ändern](WiFi-Netzwerk-ändern)
+
+ [MQTT Einstellungen](MQTT-Einstellungen)
+
+ [Energie sparen](Energie-sparen)
+
+ [Telegram Nachrichten versenden](Telegram-Nachrichten-versenden)
+
+ [Tweets versenden](Tweets-versenden)
+
+ [eMails versenden](eMails-versenden)
+
+ [Known Issues](Known-Issues)
