@@ -1,1 +1,1 @@
-TODO: MODELL KURZ BESCHREIBEN UND FUSION MODELL VERLINKEN
+Damit die Lötstellen auf der Rückseite der Platine den Briefkasten nicht berühren, wurde mit PLA ein Abstandhalter gedruckt. Die STL Datei zum Nachdrucken und eine beschreibende Skizze befinden sich im Ordner [Hardware/Digital-Fabrication/Abstandhalter-PCB](https://github.com/esdkrwl/UpcycledMailbox/tree/master/Hardware/Digital-Fabrication/Abstandhalter-PCB)
