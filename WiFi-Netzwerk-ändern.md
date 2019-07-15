@@ -1,4 +1,4 @@
-Um die WiFi-Zugangsdaten zu ändern, muss im Ordner _src_ die Datei _main.cpp_ angepasst werden.
+Um die WiFi-Zugangsdaten zu ändern, muss im Ordner [Software/Firmware/src](https://github.com/esdkrwl/UpcycledMailbox/tree/master/Software/Firmware/src) die Datei _main.cpp_ angepasst werden.
 
 const char* ssid = "NETZWERKNAME";
 
