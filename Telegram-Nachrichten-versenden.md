@@ -6,6 +6,6 @@ Durch ein Doppelklick auf **Telegram Sender** und einem einfachen Klick auf den 
 
 Im Textfeld neben Token, kann man dann den Token, welchen man von **@BotFather** erhalten hat, einfügen. Ein Klick auf **Update** und dann auf **Done**, übernimmt die Einstellungen.
 
-Im nächsten Schritt muss noch die ChatId in den beiden Knoten **Conversation** angepasst werden. Dafür muss jeweils per Doppelklick den **Conversation**-Knoten getätigt werden. In das Textfeld **ChatId **wird im Anschluss die ChatId eingetragen. Nach einem Klick auf **Done **und danach oben rechts auf **Deploy**, ist der Chatbot einsatzbereit.
+Im nächsten Schritt muss noch die ChatId in den beiden Knoten **Conversation** angepasst werden. Dafür muss jeweils per Doppelklick den **Conversation** -Knoten getätigt werden. In das Textfeld **ChatId** wird im Anschluss die ChatId eingetragen. Nach einem Klick auf **Done** und danach oben rechts auf **Deploy**, ist der Chatbot einsatzbereit.
 
 Optional können auch die Chatnachrichten im Knoten **Mail-Message** verändert oder ergänzt werden. Dafür muss man mittels Doppelklick auf den Knoten **Mail-Message** klicken und kann durch ein Klick auf den Button **Add message version** neue Nachrichten zufügen. Der Bot wählt dann zufällig eine Nachricht aus der Liste aus. Mit einem Klick auf **Done** und dann auf **Deploy**, werden die Änderungen wirksam.
