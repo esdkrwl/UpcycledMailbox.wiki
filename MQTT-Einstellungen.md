@@ -1,3 +1,6 @@
+Um die Broker-Daten zu ändern, muss im Ordner [Software/Firmware/src](https://github.com/esdkrwl/UpcycledMailbox/tree/master/Software/Firmware/src) die Datei _main.cpp_ angepasst werden.
+
+
 const char* mqtt_server = "DEIN MQTT BROKER";
 
 const char* payload_topic = "DEIN TOPIC";
