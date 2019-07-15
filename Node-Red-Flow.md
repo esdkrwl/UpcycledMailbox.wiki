@@ -1,4 +1,4 @@
-Die untere Abbildung stellt den Node-RED Flow auf dem Server dar:
+Die untere Abbildung stellt den [Node-RED Flow](https://github.com/esdkrwl/UpcycledMailbox/blob/master/Software/Node-RED/node-red.flow) auf dem Server dar:
 
 ![](https://github.com/esdkrwl/UpcycledMailbox/blob/master/Abbildungen/node-red_Flow.PNG)
 
