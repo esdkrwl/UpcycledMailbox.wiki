@@ -8,4 +8,4 @@ Der Magnetschalter befindet sich bereits in der korrekten Position, ist mit Kleb
 
 Die Status-LED ist zu Demonstrationszwecken aktiviert.
 
-Durch das Einwerfen eines Briefes oder Betätigung des Trigger-Schalters, sollte die blaue LED zu blinken beginnen. Sofern keine Änderungen an der Firmware vorgenommen wurden, wird das Leuchten LED nach etwa 10 Sekunden wieder eingestellt.
+Durch das Einwerfen eines Briefes oder Betätigung des Trigger-Schalters, sollte die blaue LED zu blinken beginnen. Sofern keine Änderungen an der Firmware vorgenommen wurden, wird das Leuchten LED nach etwa 10 Sekunden wieder eingestellt, da keine Verbindung zum WLAN aufgebaut werden konnte.
